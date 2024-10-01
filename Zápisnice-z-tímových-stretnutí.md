@@ -1,0 +1,1 @@
+Tu sa nachádzajú zápisnice z týždenných stretnutí tímu.
